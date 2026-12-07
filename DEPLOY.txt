@@ -1,0 +1,1 @@
+Upload the CONTENTS of this folder to a public GitHub repository. Settings > Pages > Deploy from a branch > main > / (root) > Save. Open the published HTTPS URL in Safari and Add to Home Screen. Do not upload personal backups. Bundled content: 717 vocabulary records, 40 English meanings, 1 reading. Reset All Progress removes local personal and imported data, not bundled content.
